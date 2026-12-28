@@ -4,7 +4,7 @@
 
 Actuarial Science graduate and MSc Data Science student with professional experience in payment operations, reconciliation, cross-border transactions and AML/KYC. My portfolio connects quantitative research with reproducible software and practical financial systems.
 
-[LinkedIn](https://www.linkedin.com/in/samuel-ndungu-6800b8194/) · [Repositories](https://github.com/samuel6183?tab=repositories)
+[LinkedIn](https://www.linkedin.com/in/samuel-ndungu-6800b8194/) · [Repositories](https://github.com/samuel6183?tab=repositories) · [Complete portfolio user guide](PORTFOLIO_USER_GUIDE.md)
 
 ## Selected research and engineering
 
