@@ -12,19 +12,19 @@ I am building towards Business Analysis by working on projects that connect oper
 
 | Project | What to review |
 |---|---|
-| [Project Sentinel — payment operations](https://github.com/samuel6183/project-sentinel) | [Business Analysis Case Study](https://github.com/samuel6183/project-sentinel/blob/main/docs/BUSINESS_ANALYSIS_CASE_STUDY.md) · Reconciliation rules, exception workflow, analyst/reviewer roles, acceptance criteria and control limitations. |
-| [CreditLedger — lending operations](https://github.com/samuel6183/creditledger) | [Business Analysis Case Study](https://github.com/samuel6183/creditledger/blob/main/docs/BUSINESS_ANALYSIS_CASE_STUDY.md) · Lending lifecycle, business rules, maker-checker approvals, repayment handling and reporting requirements. |
-| [CivicLens Africa — information systems](https://github.com/samuel6183/CivicLens-Africa) | [Technical case study](https://github.com/samuel6183/CivicLens-Africa/blob/main/CASE_STUDY.md) · Public information needs, data ingestion, search and dashboard/API design. |
+| [Reconciliation Desk — payment operations](https://github.com/samuel6183/Reconciliation-desk) | [Business Analysis Case Study](https://github.com/samuel6183/Reconciliation-desk/blob/main/docs/BUSINESS_ANALYSIS_CASE_STUDY.md) · Reconciliation rules, exception workflow, analyst/reviewer roles, acceptance criteria and control limitations. |
+| [Loan Management System](https://github.com/samuel6183/loan-management-system) | [Business Analysis Case Study](https://github.com/samuel6183/loan-management-system/blob/main/docs/BUSINESS_ANALYSIS_CASE_STUDY.md) · Lending lifecycle, business rules, maker-checker approvals, repayment handling and reporting requirements. |
+| [Public Finance Tracker](https://github.com/samuel6183/public-finance-tracker) | Public finance information, data ingestion, search and dashboard/API design. |
 
 ## Data and analytical projects
 
 | Project | What it demonstrates |
 |---|---|
-| [Kenya Monetary Policy Analysis](https://github.com/samuel6183/kenya-monetary-policy-analysis) | Official CBK and KNBS data, source reconciliation, econometric analysis, forecasting and communicating uncertainty. |
+| [Kenya Economic Data Analysis](https://github.com/samuel6183/kenya-economic-data-analysis) | Official CBK and KNBS data, source reconciliation, econometric analysis, forecasting and communicating uncertainty. |
 | [Weather Analytics Pipeline](https://github.com/samuel6183/weather-analytics-pipeline) | API integration, ETL, MongoDB and Cassandra data models, and dashboard reporting. |
-| [AlphaScope Investment Intelligence](https://github.com/samuel6183/alphascope-investment-intelligence) | Financial data screening, risk measurement, backtesting and scenario analysis. |
-| [Project Aegis](https://github.com/samuel6183/project-aegis) | A synthetic crypto-withdrawal control workflow with independent review and audit history. |
-| [NEXUS Intelligence](https://github.com/samuel6183/NEXUS-INTELLIGENCE) | Explainable content recommendations using explicit preferences and synthetic demonstration data. |
+| [Investment Screening System](https://github.com/samuel6183/investment-screening-system) | Financial data screening, risk measurement, backtesting and scenario analysis. |
+| [Crypto Transaction Monitoring](https://github.com/samuel6183/crypto-transaction-monitoring) | A synthetic crypto-transaction monitoring and control workflow with independent review and audit history. |
+| [Audience Signal](https://github.com/samuel6183/Audience-Signal) | Explainable content recommendations using explicit preferences and synthetic demonstration data. |
 
 ## How I approach a problem
 
